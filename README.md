@@ -1,4 +1,6 @@
 # Analysis-of-the-Disk-Structure-using-Sleuth-Kit
+# NAME: BHUVANESH S
+# DATE: 26/11/2026
 ## AIM:
 To analyze the disk structure of a given disk image using Sleuth Kit tools in Kali Linux.
 
@@ -71,6 +73,24 @@ icat.exe -o 2048 C:\forensics\disk.dd 6 > C:\forensics\image.jpg
 ```
 ## OUTPUT:
 Disk Structure Analysis Results
+<img width="625" height="410" alt="image" src="https://github.com/user-attachments/assets/250d00d5-cfc6-470a-8f66-d46722cc6fda" />
+
+<img width="518" height="461" alt="image" src="https://github.com/user-attachments/assets/25e5eec6-1552-40ef-9927-7672a84a6f92" />
+
+<img width="637" height="462" alt="image" src="https://github.com/user-attachments/assets/d404ec13-1111-43f6-ba2a-bb6f6bd861b5" />
+
+<img width="637" height="458" alt="image" src="https://github.com/user-attachments/assets/8f45cd9b-31ba-4b23-8919-87874dd3bdeb" />
+
+<img width="629" height="456" alt="image" src="https://github.com/user-attachments/assets/bb5649a3-f70d-4c6c-b68c-517ea5b8dd3a" />
+
+<img width="529" height="442" alt="image" src="https://github.com/user-attachments/assets/227b42d0-987a-472d-ba99-933cb885b362" />
+
+<img width="487" height="451" alt="image" src="https://github.com/user-attachments/assets/6b362635-331b-4556-bcca-c4b078503d08" />
+
+<img width="422" height="450" alt="image" src="https://github.com/user-attachments/assets/0897286a-ba81-46c1-a7ed-99360107c2d2" />
+
+<img width="423" height="217" alt="image" src="https://github.com/user-attachments/assets/bd9b136d-29cb-4660-adb2-42ce6d7971be" />
+
 
 ## RESULT:
 The analysis was performed successfully using Sleuth Kit, and the disk structure was understood in detail.
